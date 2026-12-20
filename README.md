@@ -19,4 +19,4 @@ Complete documentation -- API reference, dev guides, operational docs, and Docus
 
 ## License
 
-MIT
+[MITNC-1.0](LICENSE)
